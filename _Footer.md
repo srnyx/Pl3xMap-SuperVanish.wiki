@@ -1,6 +1,6 @@
 [Modrinth]: https://modrinth.com/plugin/pl3xmap-supervanish
-[Hangar]: https://hangar.papermc.io/srnyx/pl3xmap-supervanish
-[Spigot]: https://spigotmc.org/resources/######
+[Hangar]: https://hangar.papermc.io/srnyx/Pl3xMap-SuperVanish
+[Spigot]: https://spigotmc.org/resources/117638
 [Bukkit]: https://dev.bukkit.org/projects/pl3xmap-supervanish
 [GitHub]: https://github.com/srnyx/pl3xmap-supervanish/releases
 
